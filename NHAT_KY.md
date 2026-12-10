@@ -46,5 +46,7 @@ Mỗi chỗ đáng chú ý một dòng. Cột "Quyết định" chỉ ghi một 
 ## Kết quả lệnh `git log --oneline`
 
 ```text
-<lớn-ghi>
+265a867 Thêm lệnh undone
+19dd54b Yêu cầu: lệnh undone
+b334ea4 Điểm xuất phát
 ```
